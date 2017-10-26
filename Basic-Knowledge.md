@@ -1,0 +1,1 @@
+* 机器翻译评价标准BLEU [paper](http://www.jianshu.com/p/320ffec4e99f)
