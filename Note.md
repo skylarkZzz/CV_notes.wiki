@@ -5,4 +5,4 @@ Some Wonderful work which may used
 * Generating Sequences With Recurrent Neural Networks [demo](http://www.cs.toronto.edu/~graves/handwriting.cgi?text=hello+piggy&style=&bias=0.15&samples=3) [code](https://github.com/szcom/rnnlib)
 
 NLP related
-*machine translation system [a demo project](https://github.com/moses-smt/mosesdecoder/)
+*Massive Exploration of Neural Machine Translation Architectures [a demo project](https://github.com/moses-smt/mosesdecoder/) 
